@@ -117,4 +117,4 @@ certbot --nginx "${CERT_ARGS[@]}" --non-interactive --agree-tos -m "$EMAIL" --re
 
 echo
 echo "Fatto: https://$DOMAIN"
-echo "Log: pm2 logs traduchat-app   ·   Aggiornare: sudo bash $APP_DIR/deploy/keliweb/setup-app.sh $DOMAIN $EMAIL"
+echo "Log: pm2 logs traduchat-app   ·   Aggiornare: sudo bash $APP_DIR/deploy/keliweb/setup-app.sh $DOMAIN $EMAIL"admin@traduchat.com
